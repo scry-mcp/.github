@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="https://scryai.net"><picture><source media="(prefers-reduced-motion: reduce)" srcset="scry-dosbox-x-4x3.png"><img src="scry-dosbox-x-4x3.webp" alt="Monkey Island's lookout answering as written, then with a line written into memory" width="960"></picture></a>
+  <a href="https://scryai.net"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/scry-mcp/scry-core/main/docs/scry-dosbox-x.png"><img src="https://raw.githubusercontent.com/scry-mcp/scry-core/main/docs/scry-dosbox-x.webp" alt="Monkey Island's lookout answering as written, then with a line written into memory" width="960"></picture></a>
 </p>
 <p align="center"><em>Your client writes a new line into Monkey Island's memory, and the lookout says it.</em></p>
 
