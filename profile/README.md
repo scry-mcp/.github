@@ -40,6 +40,8 @@ a first question to ask.
 
 Both servers are built on [scry-core](https://github.com/scry-mcp/scry-core), the shared
 package; [scry-site](https://github.com/scry-mcp/scry-site) builds scryai.net from their
-documents.
+documents; and [scry-kb](https://github.com/scry-mcp/scry-kb) keeps the method and the material
+the knowledge base was written from: the harness, the reports of each slice, and every page a
+row cites.
 
 Developed by Optimiza ([Marcos Hernández](https://www.linkedin.com/in/optimiza/)), in collaboration with [MS-DOS Club](https://msdos.club) and its [podcast](https://www.ivoox.com/podcast-ms-dos-club_sq_f11160693_1.html).
